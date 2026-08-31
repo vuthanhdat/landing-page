@@ -318,28 +318,25 @@ h2 {
 
 .project-strip {
   display: grid;
-  grid-template-columns: 1.1fr 0.8fr 1fr;
-  gap: 12px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 18px;
   padding: 0 clamp(18px, 5vw, 64px);
 }
 
 .project-strip figure {
   position: relative;
-  min-height: 280px;
+  aspect-ratio: 1.18;
+  min-height: 320px;
   margin: 0;
   overflow: hidden;
   border-radius: var(--radius);
   background: var(--surface-soft);
 }
 
-.project-strip figure:nth-child(2) {
-  transform: translateY(34px);
-}
-
 .project-strip img {
   width: 100%;
   height: 100%;
-  min-height: 280px;
   object-fit: cover;
 }
 
@@ -536,6 +533,10 @@ details p {
   color: #a7e6f0;
 }
 
+.contact-card h2 {
+  color: #ffffff;
+}
+
 .contact-copy p {
   color: #d8ebf0;
 }
@@ -681,10 +682,6 @@ footer a {
 
   .project-strip {
     grid-template-columns: 1fr;
-  }
-
-  .project-strip figure:nth-child(2) {
-    transform: none;
   }
 
   .benefit-grid {
